@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+
+<header>
+   
+    <div class="container">
+         <h1>Золотое кольцо России</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">О проекте</a></li>
+                <li><a href="#directions">Направления</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#planning">Планирование</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<div class="container">
+    <main>
+        <section id="about">
+            <h1>О проекте</h1>
+            <p>
+                Добро пожаловать на сайт «Золотое кольцо России»! Здесь вы найдёте информацию о самых
+                интересных местах нашей страны.
+            </p>
+            <p>
+                Россия – самая большая страна в мире, и путешествовать по ней можно бесконечно.
+            </p>
+        </section>
+
+        <section id="directions">
+            <h2>Популярные направления</h2>
+
+            <h3>Топ-8 направлений</h3>
+            <ol>
+                <li>Сергиев Пасад</li>
+                <li>Переславль-Залесский</li>
+                <li>Ростов Великий</li>
+                <li>Ярославль</li>
+                <li>Кострома</li>
+                <li>Иваново</li>
+                <li>Суздаль</li>
+                <li>Владимир</li>
+            </ol>
+
+            <h3>Сравнение направлений</h3>
+            <table>
+                <tr>
+                    <th>Направление</th>
+                    <th>Лучшее время</th>
+                    <th>Стоимость</th>
+                </tr>
+                <tr>
+                    <td>Сергиев Посад</td>
+                    <td>Июль–август</td>
+                    <td>50 000 руб.</td>
+                </tr>
+                <tr>
+                    <td>Переславль-Залесский</td>
+                    <td>Июль–сентябрь</td>
+                    <td>60 000 руб.</td>
+                </tr>
+                <tr>
+                    <td>Иваново</td>
+                    <td>Июнь–август</td>
+                    <td>65 000 руб.</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="gallery">
+            <h2>Галерея</h2>
+
+            <div class="gallery-item">
+                <h3>Иваново</h3>
+                <img src="Иваново.webp" alt="">
+                <p>Город невест, ситцевый край!</p>
+            </div>
+
+            <div class="gallery-item">
+                <h3>Переславль-Залесский</h3>
+                <img src="переславль.jpg" alt="">
+                <p>Один из древнейших городов Центральной России.</p>
+            </div>
+            <div class="gallery-item">
+                <h3>Сергиев Пасад</h3>
+                <img src="сергиев пасад.jpg" alt="">
+                <p>Духовный центр России.</p>
+            </div>
+        </section>
+
+        <section id="planning">
+            <h2>Планирование путешествия</h2>
+
+            <form>
+                <div>
+                    <label for="name">Имя:</label>
+                    <input type="text" id="name">
+                </div>
+
+                <div>
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email">
+                </div>
+
+                <div>
+                    <strong>Выберите направление:</strong><br>
+                    <select>
+                        <option>Иваново</option>
+                        <option>Переславль-Залесский</option>
+                        <option>Кострома</option>
+                        <option>Ростов Великий</option>
+                        <option>Суздаль</option>
+                        <option>Владимир</option>
+                        <option>Сергиев Пасад</option>
+                    </select>
+                </div>
+
+                <div>
+                    <strong>Тип путешествия:</strong><br>
+                    <label><input type="radio" name="type"> Индивидуальное</label><br>
+                    <label><input type="radio" name="type"> Групповое</label>
+                </div>
+
+                <div>
+                    <strong>Дополнительно:</strong><br>
+                    <label><input type="checkbox"> Гид</label><br>
+                    <label><input type="checkbox"> Страховка</label>
+                </div>
+
+                <div>
+                    <label for="comment">Комментарии:</label><br>
+                    <textarea id="comment"></textarea>
+                </div>
+
+                <button type="submit">Отправить</button>
+                <button type="reset">Очистить</button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="contacts">
+        <p><strong>Контакты</strong></p>
+        <p>Телефон: +7 (999) 000-00-00</p>
+        <p>Email: info@travel.ru</p>
+        <p>&copy; 2025 Путешествия по России. Все права защищены.</p>
+    </footer>
+</div>
+
+
+
+    
+</body>
+</html>
